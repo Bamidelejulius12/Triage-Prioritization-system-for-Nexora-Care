@@ -8,7 +8,7 @@ __pycache__/
 
 # environment
 nexora_env/
-Notebooks/Exploratory_Data_analysis.ipynb
+Notebooks/modelling.ipynb
 
 
 # Distribution / packaging
